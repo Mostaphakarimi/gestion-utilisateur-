@@ -1,0 +1,14 @@
+{
+    "users": [
+        {
+            "name": "karimi",
+            "age": 20,
+            "email": "karimi@gmail.com"
+        },
+        {
+            "name": "hasan",
+            "age": 20,
+            "email": "hasan@gmail.com"
+        }
+    ]
+}
